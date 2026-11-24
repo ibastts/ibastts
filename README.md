@@ -12,18 +12,18 @@ Ilhéus, Bahia, Brasil
 
 ### Sobre
 
-Estudante de Bacharelado em Administração (4º semestre, Anhanguera), com sólida vivência em rotinas de departamento pessoal, fiscal e financeiro, atuando com lançamento de títulos, conciliação bancária, gestão de contratos e obrigações fiscais em sistemas como Protheus, Workfinity e Lexio. Em transição para a área de dados e automação de processos, desenvolvendo soluções em Python, SQL, Power BI e Excel Avançado.
+Estudante de Bacharelado em Administração (5º semestre, Anhanguera, previsão de conclusão: jun/2028), com sólida vivência em rotinas de departamento pessoal, fiscal e financeiro, atuando com lançamento de títulos, conciliação bancária, gestão de contratos e obrigações fiscais em sistemas como Protheus, Workfinity e Lexio. Em transição para a área de dados e automação de processos, desenvolvendo soluções em Python, SQL, Power BI e Excel Avançado.
 
 <p align="center">
-  <a href="https://ibastts.github.io/icarobastos.github.io/">
-    <img alt="Currículo Digital" src="https://img.shields.io/badge/Curr%C3%ADculo_Digital-Portf%C3%B3lio-111827?style=for-the-badge" />
-  </a>
-  <a href="https://www.linkedin.com/in/%C3%ADcaro-bastos/">
-    <img alt="LinkedIn" src="https://custom-icon-badges.demolab.com/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="https://github.com/ibastts">
-    <img alt="GitHub" src="https://custom-icon-badges.demolab.com/github/followers/ibastts?color=236ad3&labelColor=1155ba&style=for-the-badge&logo=github&label=Seguidores&logoColor=white" />
-  </a>
+<a href="https://ibastts.github.io/icarobastos.github.io/">
+<img alt="Currículo Digital" src="https://img.shields.io/badge/Curr%C3%ADculo_Digital-Portf%C3%B3lio-111827?style=for-the-badge" />
+</a>
+<a href="https://www.linkedin.com/in/%C3%ADcaro-bastos/">
+<img alt="LinkedIn" src="https://custom-icon-badges.demolab.com/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+<a href="https://github.com/ibastts">
+<img alt="GitHub" src="https://custom-icon-badges.demolab.com/github/followers/ibastts?color=236ad3&labelColor=1155ba&style=for-the-badge&logo=github&label=Seguidores&logoColor=white" />
+</a>
 </p>
 
 ---
