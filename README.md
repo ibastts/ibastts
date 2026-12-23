@@ -34,7 +34,7 @@ Estudante de Bacharelado em Administração (5º semestre, Anhanguera, previsão
 | :--- | :--- | :--- |
 | [Currículo Digital](https://ibastts.github.io/icarobastos.github.io/) | Portfólio e currículo interativo alimentado por estrutura JSON centralizada | HTML5, CSS3, JavaScript, JSON |
 | [Aprovação Automática para IA](https://github.com/ibastts/aprovacao-automatica-ia) | Monitores que aprovam em segundo plano pedidos de permissão do Muse, ChatGPT, Claude, Grok e Antigravity, sem mover o mouse | Python, UI Automation, Win32 API, Playwright |
-| [Automações Fiscais e Volumetria](https://github.com/ibastts/icarobastos.github.io/tree/main/Gertec) | Scripts de automação para rotinas fiscais e indicativo de volumetria entre filiais | Python, openpyxl, Protheus |
+| [Painel de Volumetria Fiscal + IA](https://github.com/ibastts/painel-volumetria-fiscal-ia) | Dashboard fiscal em tempo real com DuckDB, SQL Server, leitura de PDF/XML/Excel e Assistente IA | Python, DuckDB, SQL Server, JavaScript |
 | [Analisador de Compatibilidade de Vagas](https://github.com/ibastts/icarobastos.github.io/tree/main/automacao) | Captura, filtragem e pontuação de compatibilidade de vagas com exportação para Excel | Python, pandas, openpyxl |
 
 ---
