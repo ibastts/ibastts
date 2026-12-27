@@ -32,6 +32,7 @@ Estudante de Bacharelado em Administração (5º semestre, Anhanguera, previsão
 
 | Projeto | Descrição | Tecnologias |
 | :--- | :--- | :--- |
+| [Square PC](https://github.com/ibastts/square-pc) | Player de música desktop ultra-leve para Windows com ilha dinâmica flutuante, áudio reativo WASAPI, Modo Jogo e auto-ducking | C# (.NET), WinForms, WebView2, WASAPI |
 | [Currículo Digital](https://ibastts.github.io/icarobastos.github.io/) | Portfólio e currículo interativo alimentado por estrutura JSON centralizada | HTML5, CSS3, JavaScript, JSON |
 | [Aprovação Automática para IA](https://github.com/ibastts/aprovacao-automatica-ia) | Monitores que aprovam em segundo plano pedidos de permissão do Muse, ChatGPT, Claude, Grok e Antigravity, sem mover o mouse | Python, UI Automation, Win32 API, Playwright |
 | [Painel de Volumetria Fiscal + IA](https://github.com/ibastts/painel-volumetria-fiscal-ia) | Dashboard fiscal em tempo real com DuckDB, SQL Server, leitura de PDF/XML/Excel e Assistente IA | Python, DuckDB, SQL Server, JavaScript |
