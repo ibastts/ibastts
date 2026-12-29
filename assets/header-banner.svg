@@ -1,0 +1,136 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 220" width="900" height="220" role="img" aria-label="Ícaro Bastos — Dados e Automação de Processos">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b0d12"/>
+      <stop offset="55%" stop-color="#0f1522"/>
+      <stop offset="100%" stop-color="#0a0e17"/>
+    </linearGradient>
+
+    <radialGradient id="glowBlue" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#2563eb" stop-opacity="0.42"/>
+      <stop offset="60%" stop-color="#38bdf8" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#0b0d12" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="glowCyan" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.34"/>
+      <stop offset="65%" stop-color="#1d4ed8" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#0b0d12" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="waveGrad1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1d4ed8" stop-opacity="0.22"/>
+      <stop offset="50%" stop-color="#38bdf8" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#2563eb" stop-opacity="0.18"/>
+    </linearGradient>
+
+    <linearGradient id="waveGrad2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.10"/>
+      <stop offset="50%" stop-color="#60a5fa" stop-opacity="0.20"/>
+      <stop offset="100%" stop-color="#1e40af" stop-opacity="0.12"/>
+    </linearGradient>
+
+    <linearGradient id="shimmer" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#bae6fd" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="barGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#bae6fd"/>
+      <stop offset="50%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#2563eb"/>
+    </linearGradient>
+
+    <clipPath id="cardClip">
+      <rect x="1" y="1" width="898" height="218" rx="18"/>
+    </clipPath>
+
+    <style>
+      .title { font: 700 42px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Ubuntu, sans-serif; fill: #f8fafc; letter-spacing: -0.6px; }
+      .sub { font: 500 16.5px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Ubuntu, sans-serif; fill: #cbd5e1; }
+      .pill { font: 600 11px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Ubuntu, sans-serif; fill: #bae6fd; letter-spacing: 1.2px; }
+      .tag { font: 600 11.5px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Ubuntu, sans-serif; fill: #94a3b8; }
+      .eq { transform-box: fill-box; transform-origin: center bottom; }
+      .b1 { animation: eq1 1.25s ease-in-out infinite alternate; }
+      .b2 { animation: eq2 0.95s ease-in-out 0.15s infinite alternate; }
+      .b3 { animation: eq3 1.40s ease-in-out 0.30s infinite alternate; }
+      .b4 { animation: eq2 1.10s ease-in-out 0.45s infinite alternate; }
+      .b5 { animation: eq1 1.30s ease-in-out 0.20s infinite alternate; }
+      .dot { animation: pulse 2.2s ease-in-out infinite; }
+      @keyframes eq1 { 0% { transform: scaleY(0.32); opacity: 0.65; } 100% { transform: scaleY(1); opacity: 1; } }
+      @keyframes eq2 { 0% { transform: scaleY(0.45); opacity: 0.72; } 100% { transform: scaleY(1); opacity: 1; } }
+      @keyframes eq3 { 0% { transform: scaleY(0.26); opacity: 0.60; } 100% { transform: scaleY(0.95); opacity: 0.98; } }
+      @keyframes pulse { 0%, 100% { opacity: 0.55; } 50% { opacity: 1; } }
+    </style>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <rect width="900" height="220" fill="url(#bg)"/>
+
+    <!-- Subtle grid pattern -->
+    <g stroke="#ffffff" stroke-opacity="0.03" stroke-width="1">
+      <path d="M0 55 H900 M0 110 H900 M0 165 H900"/>
+      <path d="M150 0 V220 M300 0 V220 M450 0 V220 M600 0 V220 M750 0 V220"/>
+    </g>
+
+    <!-- Drifting ambient glow orbs -->
+    <circle cx="220" cy="80" r="220" fill="url(#glowBlue)">
+      <animate attributeName="cx" values="200;290;200" dur="10s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="70;115;70" dur="10s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="710" cy="110" r="200" fill="url(#glowCyan)">
+      <animate attributeName="cx" values="720;630;720" dur="12s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="120;75;120" dur="12s" repeatCount="indefinite"/>
+    </circle>
+
+    <!-- Animated flowing waves -->
+    <path fill="url(#waveGrad2)" d="M0,170 C180,145 340,198 540,172 C710,150 810,185 900,168 L900,220 L0,220 Z">
+      <animate attributeName="d" dur="8s" repeatCount="indefinite"
+        values="M0,170 C180,145 340,198 540,172 C710,150 810,185 900,168 L900,220 L0,220 Z;
+                M0,178 C170,198 370,148 560,176 C730,196 820,152 900,175 L900,220 L0,220 Z;
+                M0,170 C180,145 340,198 540,172 C710,150 810,185 900,168 L900,220 L0,220 Z"/>
+    </path>
+    <path fill="url(#waveGrad1)" d="M0,184 C200,206 380,160 590,186 C740,204 830,170 900,184 L900,220 L0,220 Z">
+      <animate attributeName="d" dur="6.5s" repeatCount="indefinite"
+        values="M0,184 C200,206 380,160 590,186 C740,204 830,170 900,184 L900,220 L0,220 Z;
+                M0,190 C190,166 390,206 600,180 C745,162 825,196 900,188 L900,220 L0,220 Z;
+                M0,184 C200,206 380,160 590,186 C740,204 830,170 900,184 L900,220 L0,220 Z"/>
+    </path>
+
+    <!-- Location pill -->
+    <g transform="translate(46, 40)">
+      <rect width="214" height="26" rx="13" fill="#ffffff" fill-opacity="0.06" stroke="#38bdf8" stroke-opacity="0.32" stroke-width="1"/>
+      <circle class="dot" cx="16" cy="13" r="4" fill="#38bdf8"/>
+      <text x="28" y="17" class="pill">ILHÉUS, BAHIA · BRASIL</text>
+    </g>
+
+    <!-- Main Name & Title -->
+    <text x="46" y="114" class="title">Ícaro Bastos</text>
+    <text x="46" y="145" class="sub">Profissional Administrativo  •  Dados &amp; Automação de Processos</text>
+    <text x="46" y="175" class="tag">Python  ·  SQL  ·  Power BI  ·  Excel Avançado  ·  C# / Linux</text>
+
+    <!-- Right-side animated equalizer widget (nod to Square PC) -->
+    <g transform="translate(748, 66)">
+      <rect x="0" y="0" width="106" height="62" rx="16" fill="#0f172a" fill-opacity="0.72" stroke="#ffffff" stroke-opacity="0.14" stroke-width="1"/>
+      <circle class="dot" cx="18" cy="18" r="3.5" fill="#38bdf8"/>
+      <rect x="28" y="15.5" width="46" height="5" rx="2.5" fill="#ffffff" fill-opacity="0.14"/>
+      <rect x="28" y="15.5" width="28" height="5" rx="2.5" fill="#38bdf8" fill-opacity="0.85">
+        <animate attributeName="width" values="18;42;18" dur="3.6s" repeatCount="indefinite"/>
+      </rect>
+      <rect class="eq b1" x="22" y="31" width="7" height="20" rx="3.5" fill="url(#barGrad)"/>
+      <rect class="eq b2" x="36" y="27" width="7" height="24" rx="3.5" fill="url(#barGrad)"/>
+      <rect class="eq b3" x="50" y="24" width="7" height="27" rx="3.5" fill="url(#barGrad)"/>
+      <rect class="eq b4" x="64" y="28" width="7" height="23" rx="3.5" fill="url(#barGrad)"/>
+      <rect class="eq b5" x="78" y="32" width="7" height="19" rx="3.5" fill="url(#barGrad)"/>
+    </g>
+
+    <!-- Specular sweep line at top -->
+    <rect x="-260" y="0" width="260" height="2" fill="url(#shimmer)">
+      <animate attributeName="x" values="-260;1100" dur="5.5s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+
+  <!-- Crisp outer border -->
+  <rect x="1" y="1" width="898" height="218" rx="18" fill="none" stroke="#ffffff" stroke-opacity="0.13" stroke-width="1"/>
+</svg>

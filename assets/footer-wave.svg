@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 90" width="900" height="90" aria-hidden="true">
+  <defs>
+    <linearGradient id="fw1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1d4ed8" stop-opacity="0.22"/>
+      <stop offset="50%" stop-color="#38bdf8" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#2563eb" stop-opacity="0.20"/>
+    </linearGradient>
+    <linearGradient id="fw2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.12"/>
+      <stop offset="50%" stop-color="#60a5fa" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#1e3a8a" stop-opacity="0.14"/>
+    </linearGradient>
+    <clipPath id="fc">
+      <rect width="900" height="90" rx="14"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#fc)">
+    <path fill="url(#fw2)" d="M0,38 C190,14 360,64 560,36 C720,14 820,50 900,34 L900,90 L0,90 Z">
+      <animate attributeName="d" dur="7s" repeatCount="indefinite"
+        values="M0,38 C190,14 360,64 560,36 C720,14 820,50 900,34 L900,90 L0,90 Z;
+                M0,44 C180,66 380,16 580,44 C735,64 825,20 900,42 L900,90 L0,90 Z;
+                M0,38 C190,14 360,64 560,36 C720,14 820,50 900,34 L900,90 L0,90 Z"/>
+    </path>
+    <path fill="url(#fw1)" d="M0,52 C210,74 390,26 600,52 C745,70 830,36 900,50 L900,90 L0,90 Z">
+      <animate attributeName="d" dur="5.5s" repeatCount="indefinite"
+        values="M0,52 C210,74 390,26 600,52 C745,70 830,36 900,50 L900,90 L0,90 Z;
+                M0,58 C200,32 400,72 610,46 C755,28 835,62 900,54 L900,90 L0,90 Z;
+                M0,52 C210,74 390,26 600,52 C745,70 830,36 900,50 L900,90 L0,90 Z"/>
+    </path>
+  </g>
+</svg>
