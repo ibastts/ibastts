@@ -1,31 +1,51 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 90" width="900" height="90" aria-hidden="true">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 72" width="900" height="72" aria-hidden="true">
   <defs>
-    <linearGradient id="fw1" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#1d4ed8" stop-opacity="0.22"/>
-      <stop offset="50%" stop-color="#38bdf8" stop-opacity="0.34"/>
-      <stop offset="100%" stop-color="#2563eb" stop-opacity="0.20"/>
+    <linearGradient id="fBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#edf4fc"/>
+      <stop offset="65%" stop-color="#f8fbff"/>
+      <stop offset="100%" stop-color="#ffffff"/>
     </linearGradient>
-    <linearGradient id="fw2" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.12"/>
-      <stop offset="50%" stop-color="#60a5fa" stop-opacity="0.22"/>
-      <stop offset="100%" stop-color="#1e3a8a" stop-opacity="0.14"/>
+    <linearGradient id="fwBack" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#dbeafe" stop-opacity="0.72"/>
+      <stop offset="50%" stop-color="#bfdbfe" stop-opacity="0.82"/>
+      <stop offset="100%" stop-color="#e2e8f0" stop-opacity="0.65"/>
+    </linearGradient>
+    <linearGradient id="fwFront" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#93c5fd" stop-opacity="0.42"/>
+      <stop offset="50%" stop-color="#60a5fa" stop-opacity="0.48"/>
+      <stop offset="100%" stop-color="#3b82f6" stop-opacity="0.34"/>
+    </linearGradient>
+    <linearGradient id="fwCrest" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#60a5fa" stop-opacity="0.14"/>
+      <stop offset="50%" stop-color="#2563eb" stop-opacity="0.40"/>
+      <stop offset="100%" stop-color="#60a5fa" stop-opacity="0.14"/>
     </linearGradient>
     <clipPath id="fc">
-      <rect width="900" height="90" rx="14"/>
+      <rect x="1" y="1" width="898" height="70" rx="14"/>
     </clipPath>
   </defs>
+
   <g clip-path="url(#fc)">
-    <path fill="url(#fw2)" d="M0,38 C190,14 360,64 560,36 C720,14 820,50 900,34 L900,90 L0,90 Z">
-      <animate attributeName="d" dur="7s" repeatCount="indefinite"
-        values="M0,38 C190,14 360,64 560,36 C720,14 820,50 900,34 L900,90 L0,90 Z;
-                M0,44 C180,66 380,16 580,44 C735,64 825,20 900,42 L900,90 L0,90 Z;
-                M0,38 C190,14 360,64 560,36 C720,14 820,50 900,34 L900,90 L0,90 Z"/>
+    <rect width="900" height="72" fill="url(#fBg)"/>
+    <path fill="url(#fwBack)" d="M0,30 C190,12 360,50 560,28 C720,12 820,40 900,26 L900,72 L0,72 Z">
+      <animate attributeName="d" dur="7.5s" repeatCount="indefinite"
+        values="M0,30 C190,12 360,50 560,28 C720,12 820,40 900,26 L900,72 L0,72 Z;
+                M0,36 C180,52 380,14 580,36 C735,50 825,16 900,34 L900,72 L0,72 Z;
+                M0,30 C190,12 360,50 560,28 C720,12 820,40 900,26 L900,72 L0,72 Z"/>
     </path>
-    <path fill="url(#fw1)" d="M0,52 C210,74 390,26 600,52 C745,70 830,36 900,50 L900,90 L0,90 Z">
-      <animate attributeName="d" dur="5.5s" repeatCount="indefinite"
-        values="M0,52 C210,74 390,26 600,52 C745,70 830,36 900,50 L900,90 L0,90 Z;
-                M0,58 C200,32 400,72 610,46 C755,28 835,62 900,54 L900,90 L0,90 Z;
-                M0,52 C210,74 390,26 600,52 C745,70 830,36 900,50 L900,90 L0,90 Z"/>
+    <path fill="url(#fwFront)" d="M0,42 C210,60 390,22 600,42 C745,56 830,30 900,41 L900,72 L0,72 Z">
+      <animate attributeName="d" dur="5.8s" repeatCount="indefinite"
+        values="M0,42 C210,60 390,22 600,42 C745,56 830,30 900,41 L900,72 L0,72 Z;
+                M0,48 C200,28 400,58 610,38 C755,24 835,50 900,45 L900,72 L0,72 Z;
+                M0,42 C210,60 390,22 600,42 C745,56 830,30 900,41 L900,72 L0,72 Z"/>
+    </path>
+    <path fill="none" stroke="url(#fwCrest)" stroke-width="1.1" d="M0,42 C210,60 390,22 600,42 C745,56 830,30 900,41">
+      <animate attributeName="d" dur="5.8s" repeatCount="indefinite"
+        values="M0,42 C210,60 390,22 600,42 C745,56 830,30 900,41;
+                M0,48 C200,28 400,58 610,38 C755,24 835,50 900,45;
+                M0,42 C210,60 390,22 600,42 C745,56 830,30 900,41"/>
     </path>
   </g>
+
+  <rect x="1" y="1" width="898" height="70" rx="14" fill="none" stroke="#c2d1e2" stroke-opacity="0.85" stroke-width="1"/>
 </svg>
